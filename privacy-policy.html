@@ -24,7 +24,7 @@
   </nav>
 
   <h1>Privacy Policy for U-Gallery</h1>
-  <p><strong>Last updated:</strong> 2026-12-29</p>
+  <p><strong>Last updated:</strong> 2027-01-01</p>
 
   <p>
     U-Gallery ("the app") is an Android gallery and file manager developed by Mako Co LLC.
@@ -32,7 +32,7 @@
   </p>
 
   <h2>Summary</h2>
-  <p><strong>U-Gallery does not collect, transmit, or share any personal data.</strong> Everything the app does happens on your device.</p>
+  <p><strong>U-Gallery does not collect or transmit any personal data.</strong> Everything the app does happens on your device. An item goes to another app only when you choose to share it or open it there.</p>
   <ul>
     <li>No analytics, no telemetry, no crash reporting.</li>
     <li>No advertising, no trackers, no third-party SDKs.</li>
@@ -52,22 +52,13 @@
       <tr><td><code>READ_MEDIA_VISUAL_USER_SELECTED</code></td><td>On Android 14 and later you may grant access to only a selection of your media rather than all of it. This permission lets the app remember that selection between launches, so you are not asked to re-pick every time.</td></tr>
       <tr><td><code>ACCESS_MEDIA_LOCATION</code></td><td>Read the location stored inside your photos, so that copies keep it and the Info panel can show it. Android asks for it together with photo access. It does not let the app see where your device is.</td></tr>
       <tr><td><code>MANAGE_MEDIA</code></td><td>Optional. If you enable "Media management" for U-Gallery in Android Settings, move and delete operations you have already confirmed in the app proceed without an additional system dialog for each file. The app works normally without it — you simply confirm each operation.</td></tr>
-      <tr><td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code></td><td>Finish a move or copy you started when you leave the app before it is done. Nothing is sent anywhere: it only moves or copies files on your device.</td></tr>
-      <tr><td><code>POST_NOTIFICATIONS</code></td><td>Optional. Show the progress of a move or copy, with a Stop button, while the app is in the background. The app sends no other notifications.</td></tr>
+      <tr><td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code></td><td>Finish a job you started, such as a move, copy, rename or ZIP, when you leave the app before it is done. Nothing is sent anywhere: it only works with files on your device.</td></tr>
+      <tr><td><code>POST_NOTIFICATIONS</code></td><td>Optional. Show the progress of such a job, with a Stop button, while the app is in the background. The app sends no other notifications.</td></tr>
       <tr><td><code>SET_WALLPAPER</code></td><td>Set a selected image as the device wallpaper when you use the "Set as wallpaper" action.</td></tr>
     </tbody>
   </table>
-  <p>
-    <strong>U-Gallery does not request All Files Access (<code>MANAGE_EXTERNAL_STORAGE</code>).</strong>
-    The app can only see photos and videos, and only in the standard media locations. It cannot read
-    documents, downloads, or other apps' files. <code>MANAGE_MEDIA</code> is a separate, narrower
-    permission that applies only to media files and grants no access to anything else.
-  </p>
-  <p>
-    Android limits the app's own writes to the <code>Pictures/</code>, <code>DCIM/</code>, and
-    (for videos) <code>Movies/</code> directories. Any other folder needs your permission first;
-    see "Folder access for moving files" below.
-  </p>
+  <p><strong>U-Gallery does not request All Files Access (<code>MANAGE_EXTERNAL_STORAGE</code>).</strong> With photo and video access, the app can see the photos and videos that Android lists on your device and SD card, including those in the <code>Download</code> folder. It does not look at other kinds of files, with one exception: comic files (<code>.cbz</code>), and only in a folder you choose or when you open one with U-Gallery. <code>MANAGE_MEDIA</code> is a separate, narrower permission that applies only to media files and grants no access to anything else.</p>
+  <p>Android limits where the app can put files by itself: <code>Pictures/</code>, <code>DCIM/</code>, <code>Movies/</code> (for videos) and, only when you choose to save items as a ZIP file, <code>Download/</code>. The ZIP file stays there until you delete it. Any other folder needs your permission first; see "Folder access for moving files" below.</p>
   <p>You can revoke any of these permissions at any time in Android Settings. Revoking them may disable the corresponding features.</p>
 
   <h2>Comics folder access</h2>
@@ -78,6 +69,7 @@
     other folder. You can revoke this at any time from within the app or by clearing the
     app's data.
   </p>
+  <p>While you read a comic, the app may keep a temporary copy of the file in its private cache. Older copies are removed automatically, and clearing the app's cache or uninstalling the app removes them all.</p>
 
   <h2>Folder access for moving files</h2>
   <p>
@@ -113,12 +105,11 @@
     U-Gallery participates in Android's standard backup system. If you have device backup enabled in your Android settings, the app's preferences may be included in your device backup and stored in your own Google account, the same way as for other apps on your device. These are your settings, your favorite and recent folders, your comic reading progress and the location of the comics folder you granted. Your albums, your favorite photos and the media index cache are <strong>not</strong> backed up: they refer to items by their position in this device's media database, which differs on another device. This is handled entirely by Android — U-Gallery does not send this data anywhere itself, and neither Mako Co LLC nor anyone else can access it. <strong>Your photos and videos are not part of this.</strong> You can turn device backup off in Android Settings.
   </p>
 
-  <h2>External players</h2>
-  <p>
-    When you open a video and choose an external player via the system chooser, Android passes a URI
-    for that video to the player you selected. U-Gallery has no control over how that third-party app
-    handles the file; please consult that app's privacy policy.
-  </p>
+  <h2>Sharing and opening items in other apps</h2>
+  <p>When you choose Share, "Open with", "Edit with", "Set as wallpaper" or an external video player, Android gives the app you pick access to the items you selected. Nothing is shared unless you choose it.</p>
+  <p>A shared photo can contain details stored inside it, such as where it was taken. "Share without location" has Android remove the location from what the other app receives.</p>
+  <p>U-Gallery has no control over how the other app handles the items; please consult that app's privacy policy.</p>
+  <p>"Send feedback" opens your own email app with the app's name and version in the subject. Nothing is sent until you send it, and we then receive your message and your email address.</p>
 
   <h2>Children's privacy</h2>
   <p>U-Gallery does not knowingly collect any data from anyone, including children.</p>

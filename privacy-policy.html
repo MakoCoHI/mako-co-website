@@ -24,7 +24,7 @@
   </nav>
 
   <h1>Privacy Policy for U-Gallery</h1>
-  <p><strong>Last updated:</strong> 2026-12-27</p>
+  <p><strong>Last updated:</strong> 2026-12-29</p>
 
   <p>
     U-Gallery ("the app") is an Android gallery and file manager developed by Mako Co LLC.
@@ -52,6 +52,8 @@
       <tr><td><code>READ_MEDIA_VISUAL_USER_SELECTED</code></td><td>On Android 14 and later you may grant access to only a selection of your media rather than all of it. This permission lets the app remember that selection between launches, so you are not asked to re-pick every time.</td></tr>
       <tr><td><code>ACCESS_MEDIA_LOCATION</code></td><td>Read the location stored inside your photos, so that copies keep it and the Info panel can show it. Android asks for it together with photo access. It does not let the app see where your device is.</td></tr>
       <tr><td><code>MANAGE_MEDIA</code></td><td>Optional. If you enable "Media management" for U-Gallery in Android Settings, move and delete operations you have already confirmed in the app proceed without an additional system dialog for each file. The app works normally without it — you simply confirm each operation.</td></tr>
+      <tr><td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_DATA_SYNC</code></td><td>Finish a move or copy you started when you leave the app before it is done. Nothing is sent anywhere: it only moves or copies files on your device.</td></tr>
+      <tr><td><code>POST_NOTIFICATIONS</code></td><td>Optional. Show the progress of a move or copy, with a Stop button, while the app is in the background. The app sends no other notifications.</td></tr>
       <tr><td><code>SET_WALLPAPER</code></td><td>Set a selected image as the device wallpaper when you use the "Set as wallpaper" action.</td></tr>
     </tbody>
   </table>
@@ -95,6 +97,7 @@
     <li><strong>Favorite and recent folders</strong> — folders you have starred for quick access, and the last few folders you moved or copied items to.</li>
     <li><strong>Comic reading progress</strong> — the last page you read in each comic, plus the location of the comics folder you granted.</li>
     <li><strong>App preferences</strong> — sort order, grid column count, theme choice, folder view mode, chosen external video player, comic reading direction, and similar UI settings.</li>
+    <li><strong>The move or copy in progress</strong> — the names and folders of the files involved, so that it can be finished if Android closes the app. Deleted once you have seen the result.</li>
     <li><strong>A media index cache</strong> — a local snapshot of the list of media on your device (file names, paths, sizes, dimensions, and dates) so the app can display your library immediately on launch instead of re-scanning.</li>
   </ul>
   <p>
@@ -102,7 +105,7 @@
     a cache file). It is not accessible to other apps. Uninstalling the app removes it.
   </p>
   <p>
-    Photos and videos are not kept in the app's own storage, with one exception: while you save the rotation of a PNG or WebP image, the app holds a temporary safety copy of the original in its private storage. The copy is deleted once the save is verified. If the save fails or is interrupted, the copy is kept only until you recover or discard it. When you move or copy media, the files stay in your device's normal media storage.
+    Photos and videos are not kept in the app's own storage, with one exception: while you save the rotation of an image, the app holds a temporary safety copy of the original in its private storage. The copy is deleted once the save is verified. If the save fails or is interrupted, the copy is kept only until you recover or discard it. When you move or copy media, the files stay in your device's normal media storage.
   </p>
 
   <h2>Android backup</h2>
@@ -121,7 +124,7 @@
   <p>U-Gallery does not knowingly collect any data from anyone, including children.</p>
 
   <h2>Changes to this policy</h2>
-  <p>If this policy changes, an updated version will be published on this page with a new "Last updated" date.</p>
+  <p>If this policy changes, an updated version will be published at the policy's public address with a new "Last updated" date.</p>
 
   <h2>Contact</h2>
   <p>Questions about this policy: <a href="mailto:mako.company.hawaii@gmail.com">mako.company.hawaii@gmail.com</a></p>
